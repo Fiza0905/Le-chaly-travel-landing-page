@@ -1,0 +1,266 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+ <style>
+	 body {
+		 margin:0px;
+	 }
+	 .container {
+		 display:grid;
+		grid-template-columns: 20% 60% 1fr;
+		 gap:7px;
+		 width:1000px;
+		 margin:0px auto;
+	 }	
+	 .col {
+		 color:#000000;
+		 background-color:#ffffff;
+
+	 }
+	 .navbar {
+		 background-color:#ffffff;
+		 overflow:hidden;
+		 font-family:Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+		 font-size:16px;
+		 padding:25px 20px;
+	 } 
+	 .navbar a {
+		float:left;
+		 color: #000000;
+		 font-size:16px;
+		 text-align:center;
+		 text-decoration: none;
+	 }
+	 .dropdown {
+		 float:left;
+		 overflow:hidden;
+	 }
+	 .dropdown .dropbtn {
+		 font-size:16px;
+		 font-family:inherit;
+		 color:#000000;
+		 background-color:inherit; 
+		 outline:none;
+		 border:none;
+
+	 }
+	 .dropdown:hover .dropbtn {
+		 background-color:#0cc0df;
+	 }
+	 .dropdown-content {
+		 display:none;
+		 position:absolute;
+		 z-index: 1;
+		 background-color: #ffffff;
+		 box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+	    min-width:170px;
+	 }
+	 .dropdown-content a {
+		 float:none;
+		 display:block;
+		 color:#000000;
+		 text-align:center;
+		 text-decoration:none;
+		 padding:12px 16px;
+	 }
+	 .dropdown-content a:hover {
+		 background-color:#ddd;
+	 }
+	 .dropdown:hover .dropdown-content {
+		 display:block;
+	 }
+	 .my-button {
+		background-color:#0cc0df;
+			border-radius:8px;
+			font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+			color:#ffffff;
+			font-size:17px;
+			border:1px solid #0cc0df;
+			width:135px;
+			height:35px;
+			margin-top:19px;
+		   float:right;
+		 margin-left:-40px;
+	 }
+	 .my-button:hover {
+			background-color:#0097b2;
+			}
+	 .hero-section {
+		 background-image:url('umrah image.png.jpeg');
+		 background-repeat:no-repeat;
+		 background-position: center;
+		 background-size:cover;
+		 position:relative;
+		 height:600px;
+		 margin-top:-50px;
+	 }
+	 .text-section {
+		 padding-top:100px;
+		 padding-left:100px
+		 
+	 }
+	 .button-section {
+		 padding-left:100px;
+		 margin-top:35px;
+	 }
+	 .button-1 {
+		 color:#ffffff;
+		 background-color:#27756F;
+		 border-radius:20px;
+		 border:1px solid #27756F;
+		 width:190px;
+		 height:35px;
+		 font-size:14px;
+		 font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+	 }
+	 .button-2 {
+		 color:#ffffff;
+		 background-color:#433E3E;
+		 border-radius:20px;
+		 border:1px solid #1C1B1B;
+		 width:130px;
+		 height:40px;
+		 font-size:14px;
+		 margin-left:20px;
+		 font-family:"Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, "sans-serif";
+	 }
+	 .button-1:hover {
+		background-color:#063635; 
+	 }
+	 .button-2:hover {
+		 background-color:#3C2C0F;
+	 }
+	 .footer-section {
+			position: relative;
+			background-color:#27756F;
+			color: #ffffff;
+            height:60px;
+		    padding-left:100px;
+		    padding-top:15px;
+		  padding-right:110px;
+}
+	 .footer-button-1 {
+		 background-color:#063635;
+		 border:1px solid #535252;
+		 display:block;
+		 width:120px;
+		 padding-left:35px;
+		 height:25px;
+		 margin-top:10px;
+		 font-size:13px;
+		 padding-top:10px;
+		 float:left;
+	 }	 
+	.contact-item-1 {
+		color: #ffffff;
+		display: block;
+		align-items: center;
+        padding-left:250px;
+		margin-top:15px;
+		font-family:Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	 }
+	 .contact-item-2 {
+		color: #ffffff;
+		display: block;
+		align-items: center;
+        padding-left:400px;
+	    margin-top:-22px;
+		 font-family:Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+		 }
+	   .contact-email {
+		color: #ffffff;
+		display: block;
+		align-items: center;
+        padding-left:580px;
+	    margin-top:-22px;
+		font-family:Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+		 }
+	 .footer-button-2 {
+		 background-color:#27756F;
+		 border:1px solid #535252;
+		 display:block;
+		 width:180px;
+		 height:25px;
+		 font-size:13px;
+		 float:right;
+		 font-family:Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+		 margin-top:-26px;
+		 color:#ffffff;
+		 padding-top:6px;
+		 
+	 }	 
+ </style>
+ </head>
+
+<body>
+	<div class="container">
+		<div class="col col-1">
+			<img src="Yellow and Black Smile Design Studio Logo.png" alt="logo" width="120" height="120">	
+		</div>
+		<div class="col col-2">
+			<div class="navbar">
+				<div class="dropdown">
+			    <button class="dropbtn">Umrah Packages
+					<i class="fa fa-caret-down"></i>
+				</button>
+				<div class="dropdown-content">
+				<a href="#">Link 1</a>
+				<a href="#">Link 2</a>
+				<a href="#">Link 3</a>
+				<a href="#">Link 4</a>
+				<a href="#">Link 5</a>
+				<a href="#">Link 6</a>
+			</div>
+			</div>
+			<a href="#ramadan umrah packages" style="padding-left:20px;">Ramadan Umrah Packages</a>
+			<a href="#Visas" style="padding-left:20px;">Visas</a>
+            <div class="dropdown" style="padding-left:20px;">
+				<button class="dropbtn">More
+				<i class="fa fa-caret-down"></i>
+					</button>
+			<div class="dropdown-content">
+				<a href="#">Link 1</a>
+				<a href="#">Link 2</a>
+				<a href="#">Link 3</a>
+				<a href="#">Link 4</a>
+				<a href="#">Link 5</a>
+				<a href="#">Link 6</a>
+				</div>
+				</div>
+			</div>		
+			</div>
+		<div class="col col-3">
+			<button class="my-button" type="button" onclick="document.location='default.asp'">📅 Call me now</button>
+	  </div>
+			</div>
+	<div class="hero-section">
+	    <div class="text-section">
+			<h5 style="border:1px solid #AAAAAA; background-color:#514943; color:#ffffff; width:270px; border-radius:25px; height:25px; text-align:center; padding-top:4px;">⛉  TRUSTED UMRAH TRAVEL AGENCY</h5>
+			<h1 style="color:#ffffff; font-family: Gotham, 'Helvetica Neue', Helvetica, Arial, 'sans-serif';">Umrah & Hajj Packages 2026<br>from the PK, Flights Hotels &<br>Visa included</h1>
+			<p style="color:#ffffff; font-family:Segoe, 'Segoe UI', 'DejaVu Sans', 'Trebuchet MS', Verdana, 'sans-serif'; font-size:13px;">Embark on your sacred spiritual journey with our premium 2026 Hajj and Umrah<br> packages, meticulously designed to offer complete peace of mind. We take care of<br>every detail, from luxury accommodations near the Haram to seamless transportation<br> and expert guided tours. Book your slot today to experience a deeply enriching, comfortable,<br> and hassle-free pilgrimage of a lifetime.</p>
+			</div>
+		<div class="button-section">
+			<button class="button-1" type="button" onClick="document.location='default.asp'">🕋    View Umrah Packages</button>
+			<button class="button-2" type="button" onClick="document.location='default.asp'">✉️ Contact Us</button>
+			</div>
+		</div><br>
+	<div class="footer-section">
+		<buton class="footer-button-1" type="button" onclick="document.location='default.asp'"><bdo dir="rtl">۲ محرم ۱۴۴۷ ہجری</bdo></buton>
+		<div class="contact-item-1">
+                ✆ 0323 9376216
+            </div>
+		<div class="contact-item-2">
+                ☏ +92 332 8076326
+            </div>
+		<div class="contact-email">
+			✉  info@lechaly.com
+			</div>
+		<buton class="footer-button-2" type="button" onclick="document.location='default.asp'">🛡️ Lahore, Pakistan|PK Based</buton>
+		
+		</div>
+	
+</body>
+</html>
